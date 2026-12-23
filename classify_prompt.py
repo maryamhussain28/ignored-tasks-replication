@@ -7,7 +7,7 @@ v3 (2026-12-06)  the model reads the WHOLE tasks.md plan; checkboxes replaced by
 v3.1 (2026-12-06) one revision after the dev set (writing for a person = agent; manual-test setup =
                  verification). Validated on the eval set. Kept unchanged in classify_prompt_v3.1_FROZEN.py.
 v4 (2026-12-08)  label set adapted to the paper's new subject, IGNORED tasks (2026-12-07),
-                 after reading 120 ignored tasks from plans outside the dev/eval/pilot sets:
+                 after reading 250 ignored tasks from plans outside the dev/eval/pilot sets:
                    - purpose: `implementation` split into code / tests / docs; `operation` split into
                      workflow (OpenSpec/PR bookkeeping) and operation (deploy, configure, monitor);
                    - environment (local/dev/prod) replaced by production (yes/no): the analysis only
