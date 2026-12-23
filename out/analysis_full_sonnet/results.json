@@ -1,0 +1,35 @@
+{
+  "run": "full_sonnet",
+  "rq1": {
+    "archived_plans": 69860,
+    "repos": 5740,
+    "tasks": 1606422,
+    "tasks_ignored": 141799,
+    "tasks_ignored_pct": 8.8,
+    "plans_with_ignored": 12085,
+    "plans_with_ignored_pct": 17.3,
+    "repos_with_ignored": 2710,
+    "repos_with_ignored_pct": 47.2,
+    "plans_partly_ticked": 9222,
+    "plans_all_unchecked": 2858,
+    "plans_all_unchecked_pct": 4.1,
+    "all_unchecked_repos": 970,
+    "all_unchecked_tasks": 81497,
+    "all_unchecked_share_of_ignored_tasks_pct": 57.5,
+    "all_unchecked_repos_that_tick_elsewhere": 874,
+    "all_unchecked_repos_that_tick_elsewhere_pct": 90.1,
+    "top10_repos_share_of_ignored_tasks_pct": 12.2
+  },
+  "coverage": {
+    "tasks_expected": 319994,
+    "tasks_labelled": 319353,
+    "plans": 9222,
+    "other_not_needed_reassigned": 137
+  },
+  "rq3": {
+    "ignored_with_reason_pct": 19.5,
+    "ignored_without_reason_pct": 80.5,
+    "completed_with_reason_pct": 2.3
+  },
+  "overall_ignore_rate_pct": 18.8
+}

@@ -1,0 +1,692 @@
+{
+  "runs": [
+    "pilot_ign_sonnet",
+    "pilot_ign_opus"
+  ],
+  "n_tasks_compared": 5719,
+  "note": "Use the `random` stratum for statements about the dataset; other strata are oversampled.",
+  "pairs": {
+    "pilot_ign_sonnet vs pilot_ign_opus": {
+      "random": {
+        "who": {
+          "n": 2899,
+          "unclear_either": 4,
+          "agree_pct": 99.4,
+          "kappa": 0.872,
+          "kappa_ci95": [
+            0.738,
+            0.978
+          ],
+          "counts_a": {
+            "agent": 2829,
+            "human": 68,
+            "both": 2
+          },
+          "counts_b": {
+            "agent": 2841,
+            "human": 55,
+            "both": 3
+          }
+        },
+        "purpose": {
+          "n": 2899,
+          "unclear_either": 4,
+          "agree_pct": 98.0,
+          "kappa": 0.97,
+          "kappa_ci95": [
+            0.953,
+            0.984
+          ],
+          "counts_a": {
+            "code": 1522,
+            "verification": 567,
+            "tests": 446,
+            "docs": 269,
+            "workflow": 71,
+            "operation": 24
+          },
+          "counts_b": {
+            "code": 1538,
+            "verification": 559,
+            "tests": 456,
+            "docs": 251,
+            "workflow": 75,
+            "operation": 20
+          }
+        },
+        "production": {
+          "n": 2903,
+          "unclear_either": 0,
+          "agree_pct": 99.8,
+          "kappa": 0.799,
+          "kappa_ci95": [
+            0.571,
+            1.0
+          ],
+          "counts_a": {
+            "no": 2890,
+            "yes": 13
+          },
+          "counts_b": {
+            "no": 2886,
+            "yes": 17
+          }
+        },
+        "plan_note": {
+          "n": 2903,
+          "unclear_either": 0,
+          "agree_pct": 91.1,
+          "kappa": 0.624,
+          "kappa_ci95": [
+            0.43,
+            0.819
+          ],
+          "counts_a": {
+            "none": 2630,
+            "other": 125,
+            "deferred": 68,
+            "blocked": 49,
+            "optional": 31
+          },
+          "counts_b": {
+            "none": 2432,
+            "other": 304,
+            "blocked": 79,
+            "deferred": 62,
+            "optional": 26
+          }
+        },
+        "human_verification": {
+          "n": 2899,
+          "unclear_either": 4,
+          "agree_pct": 99.5,
+          "kappa": 0.875,
+          "kappa_ci95": [
+            0.727,
+            0.99
+          ],
+          "counts_a": {
+            "no": 2836,
+            "yes": 63
+          },
+          "counts_b": {
+            "no": 2848,
+            "yes": 51
+          }
+        },
+        "any_plan_note": {
+          "n": 2903,
+          "unclear_either": 0,
+          "agree_pct": 92.5,
+          "kappa": 0.667,
+          "kappa_ci95": [
+            0.434,
+            0.888
+          ],
+          "counts_a": {
+            "no": 2630,
+            "yes": 273
+          },
+          "counts_b": {
+            "no": 2432,
+            "yes": 471
+          }
+        }
+      },
+      "large": {
+        "who": {
+          "n": 2815,
+          "unclear_either": 1,
+          "agree_pct": 100.0,
+          "kappa": 1.0,
+          "kappa_ci95": [
+            1.0,
+            1.0
+          ],
+          "counts_a": {
+            "agent": 2793,
+            "human": 22
+          },
+          "counts_b": {
+            "agent": 2793,
+            "human": 22
+          }
+        },
+        "purpose": {
+          "n": 2815,
+          "unclear_either": 1,
+          "agree_pct": 98.7,
+          "kappa": 0.978,
+          "kappa_ci95": [
+            0.966,
+            0.987
+          ],
+          "counts_a": {
+            "code": 1668,
+            "verification": 485,
+            "tests": 393,
+            "docs": 184,
+            "workflow": 59,
+            "operation": 26
+          },
+          "counts_b": {
+            "code": 1671,
+            "verification": 489,
+            "tests": 385,
+            "docs": 183,
+            "workflow": 61,
+            "operation": 26
+          }
+        },
+        "production": {
+          "n": 2816,
+          "unclear_either": 0,
+          "agree_pct": 99.9,
+          "kappa": 0.914,
+          "kappa_ci95": [
+            0.0,
+            1.0
+          ],
+          "counts_a": {
+            "no": 2798,
+            "yes": 18
+          },
+          "counts_b": {
+            "no": 2799,
+            "yes": 17
+          }
+        },
+        "plan_note": {
+          "n": 2816,
+          "unclear_either": 0,
+          "agree_pct": 92.0,
+          "kappa": 0.64,
+          "kappa_ci95": [
+            0.458,
+            0.812
+          ],
+          "counts_a": {
+            "none": 2478,
+            "other": 206,
+            "deferred": 79,
+            "blocked": 35,
+            "optional": 18
+          },
+          "counts_b": {
+            "none": 2472,
+            "other": 213,
+            "deferred": 65,
+            "blocked": 45,
+            "optional": 21
+          }
+        },
+        "human_verification": {
+          "n": 2815,
+          "unclear_either": 1,
+          "agree_pct": 100.0,
+          "kappa": 1.0,
+          "kappa_ci95": [
+            1.0,
+            1.0
+          ],
+          "counts_a": {
+            "no": 2798,
+            "yes": 17
+          },
+          "counts_b": {
+            "no": 2798,
+            "yes": 17
+          }
+        },
+        "any_plan_note": {
+          "n": 2816,
+          "unclear_either": 0,
+          "agree_pct": 92.6,
+          "kappa": 0.653,
+          "kappa_ci95": [
+            0.46,
+            0.831
+          ],
+          "counts_a": {
+            "no": 2478,
+            "yes": 338
+          },
+          "counts_b": {
+            "no": 2472,
+            "yes": 344
+          }
+        }
+      },
+      "pooled": {
+        "who": {
+          "n": 5714,
+          "unclear_either": 5,
+          "agree_pct": 99.7,
+          "kappa": 0.906,
+          "kappa_ci95": [
+            0.797,
+            0.984
+          ],
+          "counts_a": {
+            "agent": 5622,
+            "human": 90,
+            "both": 2
+          },
+          "counts_b": {
+            "agent": 5634,
+            "human": 77,
+            "both": 3
+          }
+        },
+        "purpose": {
+          "n": 5714,
+          "unclear_either": 5,
+          "agree_pct": 98.4,
+          "kappa": 0.974,
+          "kappa_ci95": [
+            0.963,
+            0.982
+          ],
+          "counts_a": {
+            "code": 3190,
+            "verification": 1052,
+            "tests": 839,
+            "docs": 453,
+            "workflow": 130,
+            "operation": 50
+          },
+          "counts_b": {
+            "code": 3209,
+            "verification": 1048,
+            "tests": 841,
+            "docs": 434,
+            "workflow": 136,
+            "operation": 46
+          }
+        },
+        "production": {
+          "n": 5719,
+          "unclear_either": 0,
+          "agree_pct": 99.8,
+          "kappa": 0.861,
+          "kappa_ci95": [
+            0.687,
+            0.958
+          ],
+          "counts_a": {
+            "no": 5688,
+            "yes": 31
+          },
+          "counts_b": {
+            "no": 5685,
+            "yes": 34
+          }
+        },
+        "plan_note": {
+          "n": 5719,
+          "unclear_either": 0,
+          "agree_pct": 91.6,
+          "kappa": 0.631,
+          "kappa_ci95": [
+            0.491,
+            0.776
+          ],
+          "counts_a": {
+            "none": 5108,
+            "other": 331,
+            "deferred": 147,
+            "blocked": 84,
+            "optional": 49
+          },
+          "counts_b": {
+            "none": 4904,
+            "other": 517,
+            "deferred": 127,
+            "blocked": 124,
+            "optional": 47
+          }
+        },
+        "human_verification": {
+          "n": 5714,
+          "unclear_either": 5,
+          "agree_pct": 99.8,
+          "kappa": 0.904,
+          "kappa_ci95": [
+            0.787,
+            0.993
+          ],
+          "counts_a": {
+            "no": 5634,
+            "yes": 80
+          },
+          "counts_b": {
+            "no": 5646,
+            "yes": 68
+          }
+        },
+        "any_plan_note": {
+          "n": 5719,
+          "unclear_either": 0,
+          "agree_pct": 92.6,
+          "kappa": 0.66,
+          "kappa_ci95": [
+            0.502,
+            0.823
+          ],
+          "counts_a": {
+            "no": 5108,
+            "yes": 611
+          },
+          "counts_b": {
+            "no": 4904,
+            "yes": 815
+          }
+        }
+      }
+    }
+  },
+  "vs_keywords": {
+    "pilot_ign_sonnet": {
+      "random vs T1": {
+        "n": 2903,
+        "unclear_either": 0,
+        "agree_pct": 97.6,
+        "kappa": 0.0,
+        "kappa_ci95": [
+          0.0,
+          0.0
+        ],
+        "counts_a": {
+          "no": 2833,
+          "yes": 70
+        },
+        "counts_b": {
+          "no": 2903
+        }
+      },
+      "random vs T2": {
+        "n": 2903,
+        "unclear_either": 0,
+        "agree_pct": 98.1,
+        "kappa": 0.406,
+        "kappa_ci95": [
+          0.155,
+          0.66
+        ],
+        "counts_a": {
+          "no": 2833,
+          "yes": 70
+        },
+        "counts_b": {
+          "no": 2881,
+          "yes": 22
+        }
+      },
+      "large vs T1": {
+        "n": 2816,
+        "unclear_either": 0,
+        "agree_pct": 99.3,
+        "kappa": 0.239,
+        "kappa_ci95": [
+          0.0,
+          0.74
+        ],
+        "counts_a": {
+          "no": 2794,
+          "yes": 22
+        },
+        "counts_b": {
+          "no": 2813,
+          "yes": 3
+        }
+      },
+      "large vs T2": {
+        "n": 2816,
+        "unclear_either": 0,
+        "agree_pct": 99.6,
+        "kappa": 0.684,
+        "kappa_ci95": [
+          0.203,
+          0.963
+        ],
+        "counts_a": {
+          "no": 2794,
+          "yes": 22
+        },
+        "counts_b": {
+          "no": 2803,
+          "yes": 13
+        }
+      }
+    },
+    "pilot_ign_opus": {
+      "random vs T1": {
+        "n": 2899,
+        "unclear_either": 4,
+        "agree_pct": 98.0,
+        "kappa": 0.0,
+        "kappa_ci95": [
+          0.0,
+          0.0
+        ],
+        "counts_a": {
+          "no": 2841,
+          "yes": 58
+        },
+        "counts_b": {
+          "no": 2899
+        }
+      },
+      "random vs T2": {
+        "n": 2899,
+        "unclear_either": 4,
+        "agree_pct": 98.6,
+        "kappa": 0.494,
+        "kappa_ci95": [
+          0.232,
+          0.727
+        ],
+        "counts_a": {
+          "no": 2841,
+          "yes": 58
+        },
+        "counts_b": {
+          "no": 2877,
+          "yes": 22
+        }
+      },
+      "large vs T1": {
+        "n": 2815,
+        "unclear_either": 1,
+        "agree_pct": 99.3,
+        "kappa": 0.239,
+        "kappa_ci95": [
+          0.0,
+          0.74
+        ],
+        "counts_a": {
+          "no": 2793,
+          "yes": 22
+        },
+        "counts_b": {
+          "no": 2812,
+          "yes": 3
+        }
+      },
+      "large vs T2": {
+        "n": 2815,
+        "unclear_either": 1,
+        "agree_pct": 99.6,
+        "kappa": 0.684,
+        "kappa_ci95": [
+          0.203,
+          0.963
+        ],
+        "counts_a": {
+          "no": 2793,
+          "yes": 22
+        },
+        "counts_b": {
+          "no": 2802,
+          "yes": 13
+        }
+      }
+    }
+  },
+  "random_stratum": {
+    "n": 2903,
+    "keyword_T2_pct": 0.76,
+    "pilot_ign_sonnet": {
+      "human_n": 68,
+      "human_or_both_n": 70,
+      "human_verification_n": 63,
+      "unclear_who_n": 0
+    },
+    "pilot_ign_opus": {
+      "human_n": 55,
+      "human_or_both_n": 58,
+      "human_verification_n": 51,
+      "unclear_who_n": 4
+    }
+  },
+  "cost": {
+    "pilot_ign_sonnet": {
+      "model": "claude-sonnet-5-5",
+      "usd": 2.21,
+      "tasks": 5719,
+      "usd_per_1k_tasks": 0.387,
+      "projected_all_tasks_usd": 622,
+      "output_tokens_per_task": 45.7
+    },
+    "pilot_ign_opus": {
+      "model": "claude-opus-5-5",
+      "usd": 4.08,
+      "tasks": 5874,
+      "usd_per_1k_tasks": 0.695,
+      "projected_all_tasks_usd": 1116,
+      "output_tokens_per_task": 42.7
+    }
+  },
+  "preview_random_ignored_vs_completed_pct": {
+    "pilot_ign_sonnet": {
+      "who": {
+        "completed": {
+          "agent": 98.8,
+          "both": 0.1,
+          "human": 1.1
+        },
+        "ignored": {
+          "agent": 94.9,
+          "both": 0.0,
+          "human": 5.1
+        }
+      },
+      "purpose": {
+        "completed": {
+          "code": 57.7,
+          "docs": 8.7,
+          "operation": 0.4,
+          "tests": 15.1,
+          "verification": 16.5,
+          "workflow": 1.6
+        },
+        "ignored": {
+          "code": 40.2,
+          "docs": 10.9,
+          "operation": 1.8,
+          "tests": 16.1,
+          "verification": 26.5,
+          "workflow": 4.4
+        }
+      },
+      "production": {
+        "completed": {
+          "no": 99.6,
+          "yes": 0.4
+        },
+        "ignored": {
+          "no": 99.4,
+          "yes": 0.6
+        }
+      },
+      "plan_note": {
+        "completed": {
+          "blocked": 0.1,
+          "deferred": 0.8,
+          "none": 92.8,
+          "optional": 0.6,
+          "other": 5.6
+        },
+        "ignored": {
+          "blocked": 5.2,
+          "deferred": 5.8,
+          "none": 85.6,
+          "optional": 2.2,
+          "other": 1.2
+        }
+      }
+    },
+    "pilot_ign_opus": {
+      "who": {
+        "completed": {
+          "agent": 99.2,
+          "both": 0.1,
+          "human": 0.7,
+          "unclear": 0.0
+        },
+        "ignored": {
+          "agent": 94.9,
+          "both": 0.0,
+          "human": 4.6,
+          "unclear": 0.5
+        }
+      },
+      "purpose": {
+        "completed": {
+          "code": 58.0,
+          "docs": 8.5,
+          "operation": 0.3,
+          "tests": 15.1,
+          "unclear": 0.0,
+          "verification": 16.4,
+          "workflow": 1.7
+        },
+        "ignored": {
+          "code": 41.5,
+          "docs": 9.1,
+          "operation": 1.6,
+          "tests": 17.0,
+          "unclear": 0.5,
+          "verification": 25.9,
+          "workflow": 4.5
+        }
+      },
+      "production": {
+        "completed": {
+          "no": 99.4,
+          "yes": 0.6
+        },
+        "ignored": {
+          "no": 99.4,
+          "yes": 0.6
+        }
+      },
+      "plan_note": {
+        "completed": {
+          "blocked": 1.0,
+          "deferred": 0.6,
+          "none": 83.2,
+          "optional": 0.4,
+          "other": 14.7
+        },
+        "ignored": {
+          "blocked": 6.6,
+          "deferred": 5.7,
+          "none": 85.0,
+          "optional": 1.9,
+          "other": 0.8
+        }
+      }
+    }
+  }
+}
