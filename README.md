@@ -71,9 +71,9 @@ Re-labelling is optional and costs API credits: `python 40_classify.py dry-run -
 
 Label rules applied in the analysis (`50_analysis.py`): `human` and `both` form *human-involved*; `plan_note = other` counts as `none`, except when the cited cue says the task is not needed (then `deferred`); `unclear` is excluded per dimension.
 
-## Reference sample of 250 ignored tasks
+## Reference of 250 ignored tasks used to induce labels
 
-`reference_sample_250.csv` is a **new** simple random sample (seed 2027) of 250 ignored tasks from the RQ2/RQ3 plans, excluding the prompt-development, evaluation and pilot plans. It is **not** the set of tasks read during label design. It is provided so that readers can inspect how the categories apply to ignored tasks. Run `python 35_reference_sample_250.py --with-text` after the data steps above to add each task's text and plan context. `plan_note` values in this file are the raw model labels (before `other` → `none`).
+`reference_sample_250.csv` is a random sample of 250 ignored tasks from the RQ2/RQ3 plans, excluding the prompt-development, evaluation and pilot plans.It is provided so that readers can inspect how the categories apply to ignored tasks. Run `python 35_reference_sample_250.py --with-text` after the data steps above to add each task's text and plan context. `plan_note` values in this file are the raw model labels (before `other` → `none`).
 
 ## Human validation
 
