@@ -1,0 +1,151 @@
+review_id,task_id,spec_id,tid,status,part,who,purpose,production,plan_note,cue
+V001,t0058703,BlackBeltTechnology/pi-agent-dashboard::openspec/changes/archive/2026-04-18-fix-windows-server-parity/tasks.md,T29,open,A_ignored,human,verification,no,deferred,Manual repro; Deferred — manual verification
+V002,t0085185,CT-Generator/ct-gen::openspec/changes/archive/2026-05-04-v2-rebuild/tasks.md,T47,open,A_ignored,agent,code,no,deferred,SSE streaming is a planned upgrade
+V003,t0107345,CyberdyneCorp/CyberMeshGenerator::openspec/changes/archive/2026-07-04-add-quality-mesh-generation/tasks.md,T19,open,A_ignored,agent,code,no,deferred,Deferred (later increments)
+V004,t0402566,VEAF/VEAF-foothold-checkpoint-tool::openspec/changes/archive/2026-02-16-dcsserverbot-integration/tasks.md,T281,open,B_person,human,verification,no,none,Manual Testing
+V005,t1516644,vplvua/fop-docs-app::openspec/changes/archive/2026-05-30-match-act-to-sample/tasks.md,T22,done,A_completed,agent,code,no,none,
+V006,t0578164,caseyWebb/yet-another-meal-planner::openspec/changes/archive/2026-07-09-rebrand-to-yamp/tasks.md,T31,open,B_operation,human,operation,no,none,"operator action, last"
+V007,t0308622,Proskynete/eduardoalvarez.dev::openspec/changes/archive/2026-02-27-seo-improvements/tasks.md,T8,done,A_completed,agent,code,no,none,
+V008,t0068263,BlackBeltTechnology/pi-agent-dashboard::openspec/changes/archive/2026-06-23-add-playwright-e2e/tasks.md,T17,open,B_reason,agent,tests,no,deferred,"authored later, NOT in this change"
+V009,t1254580,pedromsilvapt/my-music::openspec/changes/archive/2026-05-07-cli-sync-integration-tests/tasks.md,T31,open,A_ignored,agent,verification,no,none,
+V010,t1206401,nold-ai/specfact-cli::openspec/changes/archive/2026-04-08-agile-01-feature-hierarchy/tasks.md,T5,open,B_operation,agent,operation,no,none,
+V011,t0287126,NahuelA19/food_store_gestion::openspec/changes/archive/2026-05-08-implement-checkout-and-orders/tasks.md,T2,done,A_completed,agent,code,no,none,
+V012,t1324273,ruan-cat/11comm::openspec/changes/archive/2025-12-21-fix-list-pages-code-patterns/tasks.md,T130,open,A_ignored,agent,verification,no,none,
+V013,t1115839,maxkuminov/obsidian-mcp::openspec/changes/archive/2026-04-25-vault-guide-with-primer/tasks.md,T15,done,B_person,human,verification,no,other,Manually invoke the tool
+V014,t0408690,WarcryMaster/SauronSheet::openspec/changes/archive/2026-05-28-replace-pdf-import-with-excel/tasks.md,T37,open,A_ignored,agent,operation,no,blocked,[PENDING] Desbloquear
+V015,t1193414,nikondrat/media2rag::openspec/changes/archive/2026-06-10-add-llm-telemetry/tasks.md,T34,open,B_reason,agent,verification,no,blocked,requires LLM backend
+V016,t0711679,dragonking1991/MiniNewPortal::openspec/changes/archive/2026-05-16-mini-news-portal/tasks.md,T66,open,A_ignored,agent,docs,no,none,
+V017,t1138478,mipmip/mip.rs::openspec/changes/archive/2026-06-01-add-katex-math/tasks.md,T27,open,B_person,human,verification,no,none,Manual verification
+V018,t0504881,askenaz-dev/forge-eng-fabric::openspec/changes/archive/2026-05-15-alfred-autonomous-platform-ops/tasks.md,T44,done,A_completed,agent,code,no,none,
+V019,t0827490,gadgetmies/fomoplayer::openspec/changes/archive/2026-05-05-queue-row-navigation-links/tasks.md,T14,open,B_person,human,verification,no,none,Manual verification
+V020,t1244266,pablo-albaladejo/kaiord::openspec/changes/archive/2026-06-13-train2go-links-and-day-comments/tasks.md,T24,done,A_completed,agent,workflow,no,none,
+V021,t0857892,gsulloa/argus::openspec/changes/archive/2026-04-29-edit-table-data/tasks.md,T84,open,A_ignored,human,verification,no,blocked,require a live Postgres; flagged for the user
+V022,t1586844,zhenheco/autoseo::openspec/changes/archive/2025-11-11-restructure-lifetime-pricing/tasks.md,T40,open,A_ignored,agent,code,no,none,
+V023,t0873845,haolipeng/ebpf-based-microsegment::openspec/changes/archive/2025-11-07-add-web-ui-flow-analytics/tasks.md,T99,open,A_ignored,agent,verification,no,none,
+V024,t0227043,KiritoKing/PixiMoe.rs::openspec/changes/archive/2025-12-06-validate-image-health/tasks.md,T82,open,A_ignored,agent,code,no,none,
+V025,t1421159,tatargabor/set-core::openspec/changes/archive/2026-02-06-add-ralph-loop/tasks.md,T86,open,B_reason,agent,code,no,deferred,Out of Scope v1
+V026,t1381593,snowzhaozhj/claude-devtools-rs::openspec/changes/archive/2026-05-27-config-version-frontend/tasks.md,T9,open,A_ignored,agent,workflow,no,none,
+V027,t1438282,tencentcloudstack/terraform-provider-tencentcloud::openspec/changes/archive/2026-03-18-add-cls-dashboard-resource/tasks.md,T89,done,A_completed,agent,code,no,none,
+V028,t0487857,anderson930420/AlphaForge::openspec/changes/archive/2026-04-12-refactor-storage-artifact-ownership/tasks.md,T12,done,A_completed,agent,code,no,none,
+V029,t0416690,Xeonice/cloud-agent-platform::openspec/changes/archive/2026-06-17-automated-release-versioning/tasks.md,T6,open,B_person,human,operation,no,none,User-provisioned — assistant cannot create credentials
+V030,t1119710,mcclueless/levendgemeinschapq::openspec/changes/archive/2026-06-24-community-event-calendar/tasks.md,T46,done,A_completed,agent,code,no,none,
+V031,t1060443,lgili/Pulsim::openspec/changes/archive/2026-05-10-add-fmi-export/tasks.md,T16,open,B_reason,agent,code,no,deferred,stretch; deferred
+V032,t0791970,fireman333/study-rpg::openspec/changes/archive/2026-05-28-polish-neurons-final/tasks.md,T37,done,B_reason,agent,code,no,deferred,無 P1 polish 必要
+V033,t1110139,masch/impenetrable-connect::openspec/changes/archive/2026-05-01-venture-management-and-capacity-fix/tasks.md,T1,done,A_completed,agent,code,no,none,
+V034,t0515913,awesomejerry/github-os::openspec/changes/archive/2026-02-19-pr-ops/tasks.md,T28,open,A_ignored,agent,verification,no,none,
+V035,t0827418,gadgetmies/fomoplayer::openspec/changes/archive/2026-05-05-bandcamp-row-buttons-after-time/tasks.md,T7,open,B_person,human,verification,no,none,Manual verification
+V036,t1237923,oulasvirta/ChoreAid::openspec/changes/archive/2026-02-11-add-favicon/tasks.md,T34,open,A_ignored,human,verification,no,none,**MANUAL TEST REQUIRED**
+V037,t1498066,twotwoba/oxnorm-cli::openspec/changes/archive/2026-03-18-project-config-upgrader/tasks.md,T59,open,A_ignored,agent,tests,no,none,
+V038,t0527823,bcl1713/starlink-dashboard::openspec/changes/archive/2026-01-08-add-realtime-timeline-preview/tasks.md,T24,open,B_reason,agent,code,no,deferred,Deferred to v0.2.0
+V039,t0782106,filipeesch/railyin::openspec/changes/archive/2026-04-26-workspace-management-ui/tasks.md,T19,open,A_ignored,agent,code,no,none,
+V040,t0991990,kazemim99/Booking::openspec/changes/archive/2025-11-17-add-provider-image-gallery/tasks.md,T236,open,B_operation,agent,operation,yes,none,Production deployment; first 24 hours
+V041,t0917097,ishenli/investment-agent::openspec/changes/archive/2026-02-11-add-user-authentication/tasks.md,T49,open,A_ignored,agent,verification,no,optional,完善与质量保证（可选）
+V042,t1456261,timlawrenz/fluffy-train::openspec/changes/archive/2025-11-18-add-content-strategy-engine/tasks.md,T335,open,A_ignored,agent,docs,no,none,
+V043,t1375501,smy-101/re-flow::openspec/changes/archive/2026-03-02-migrate-item-detail-from-mock-to-api/tasks.md,T5,open,A_ignored,human,verification,no,none,Manually test accessing `/items/1`
+V044,t1369090,slepher/x4-station-calculator::openspec/changes/archive/2026-04-26-production-workbench-refactory/tasks.md,T70,open,A_ignored,agent,code,no,none,
+V045,t0582073,ccradle/findABed::openspec/changes/archive/2026-04-16-cross-tenant-isolation-audit/tasks.md,T12,done,A_completed,agent,tests,no,none,
+V046,t0044454,BD-AI-SDLC/claudboard::openspec/changes/archive/2026-05-18-workspace-feature-workflow/tasks.md,T66,done,A_completed,agent,code,no,none,
+V047,t1465463,tobiascervin/symbarator::openspec/changes/archive/2026-05-04-inventory-management-modal/tasks.md,T3,done,A_completed,agent,code,no,none,
+V048,t1548057,xza-m/cubic3-data-platform::openspec/changes/archive/2026-01-23-app-center-event-unification/tasks.md,T29,open,B_reason,agent,code,no,optional,可选
+V049,t0158995,GroundX-Studio/workspace-groundx-v2-ui-a7a4fac7::openspec/changes/archive/2026-06-04-2026-06-04-close-issues-18-19-20/tasks.md,T28,open,A_ignored,agent,verification,no,none,
+V050,t0611782,cianfhoghlaim/cianfhoghlaim::openspec/changes/archive/2026-07-06-2026-07-06-add-dev-env-demo-tools-to-adk-agents/tasks.md,T13,done,A_completed,agent,code,no,none,
+V051,t0401743,UsinaDeJusticia/simposio_remotion::openspec/changes/archive/2026-03-08-integrate-event-json/tasks.md,T76,open,A_ignored,agent,code,no,none,
+V052,t0987811,kalbasit/gh-actions::openspec/changes/archive/2026-05-22-add-renovate-config/tasks.md,T9,open,A_ignored,agent,verification,no,none,
+V053,t0359681,Steven-Mendez/nica-erp::openspec/changes/archive/2026-06-03-surface-success-toasts-on-writes/tasks.md,T9,open,A_ignored,agent,tests,no,deferred,Not in scope to repair
+V054,t0016384,ACFUN-FOSS/ACLiveFrame::openspec/changes/archive/2025-11-03-update-layout-to-ui2-spec/tasks.md,T78,done,A_completed,agent,code,no,none,
+V055,t1419200,talmolab/sleap-roots::openspec/changes/archive/benchmark-regression-detection/tasks.md,T58,done,A_completed,agent,docs,no,none,
+V056,t0099344,CodingCodingK/mas-pipeline::openspec/changes/archive/2026-04-11-refactor-gateway-use-session-runner/tasks.md,T37,open,B_workflow,agent,workflow,no,none,
+V057,t0252236,MWest2020/Ops_to_Biz::openspec/changes/archive/iso-refactor/tasks.md,T94,open,A_ignored,agent,code,no,none,
+V058,t0003790,0yukali0/Share-skills::openspec/changes/archive/2026-03-24-roboflow-flyte-ray-train/tasks.md,T15,open,B_person,human,verification,no,none,(manual test)
+V059,t0624227,code4history/Weiwudi::openspec/changes/archive/2025-12-24-cicd-ready/tasks.md,T25,open,A_ignored,agent,verification,no,none,
+V060,t1319103,roshbhatia/sysinit::openspec/changes/archive/2026-05-19-rewrite-opinionated-writing-skills/tasks.md,T24,open,A_ignored,human,verification,no,none,user invokes one of the new slash commands
+V061,t0579151,cckawaii0808/cckawaii0808.github.io::openspec/changes/archive/2025-12-09-init-fullstack-portfolio/tasks.md,T2,done,A_completed,agent,code,no,none,
+V062,t1097392,mammalwithashell/digimon-deck-list-builder::openspec/changes/archive/2026-05-23-align-deletion-with-dcgo-model/tasks.md,T55,done,A_completed,agent,verification,no,none,
+V063,t0788974,fireman333/study-rpg::openspec/changes/archive/2026-05-19-add-er-consultation-feature/tasks.md,T62,done,A_completed,agent,code,no,none,
+V064,t0173851,HiroyukiFuruno/KatanA::openspec/changes/archive/2026-04-25-superseded-local-llm-ui-integration/tasks.md,T15,open,B_reason,agent,code,no,deferred,active 対象から外す
+V065,t1014925,kobe4cn/sample_data_agent::openspec/changes/archive/2025-11-17-add-python-sandbox/tasks.md,T65,open,B_reason,agent,tests,no,optional,未来改进任务（可选）
+V066,t1436524,tedivm/oscilla::openspec/changes/archive/2026-04-13-api-routing-and-dev-stack/tasks.md,T15,done,A_completed,agent,code,no,none,
+V067,t0607731,cianfhoghlaim/cianfhoghlaim::openspec/changes/archive/2026-06-08-croilar-hf-build-small-2026-demo/tasks.md,T5,done,A_completed,agent,docs,no,none,
+V068,t0789436,fireman333/study-rpg::openspec/changes/archive/2026-05-19-fix-medexam2-trailing-answer-key/tasks.md,T16,open,B_workflow,agent,workflow,no,none,
+V069,t1330785,rustyrazorblade/easy-db-lab::openspec/changes/archive/2026-05-15-declarative-workload-install-steps/tasks.md,T42,open,A_ignored,agent,code,no,none,
+V070,t0973564,jpelaezcardenas/antigravity-app::openspec/changes/archive/2026-06-24-agentic-performance-management-phase4/tasks.md,T9,done,B_operation,agent,operation,yes,none,deploy Slice 1 migrations to Railway/Supabase production
+V071,t0718363,ducnmm/octopus::openspec/changes/archive/2026-06-09-restructure-server-architecture/tasks.md,T42,open,A_ignored,agent,code,no,none,
+V072,t0452249,aditrioka/nearyou-id::openspec/changes/archive/2026-06-07-mobile-analytics-consent-screen/tasks.md,T1,done,A_completed,agent,verification,no,none,
+V073,t0940340,jaxxstorm/landlord::openspec/changes/archive/2026-02-02-public-docs-refresh/tasks.md,T16,open,A_ignored,agent,verification,no,none,
+V074,t1290133,rbeezley/myk9-platform::openspec/changes/archive/2026-07-04-admin-system-health-board/tasks.md,T19,open,B_workflow,agent,workflow,no,none,
+V075,t0961731,jobana/podcast-app-threxio::openspec/changes/archive/2026-06-11-domain-types/tasks.md,T8,open,A_ignored,agent,workflow,no,none,
+V076,t1409747,susomejias/rembric::openspec/changes/archive/2026-05-19-add-opencode-session-summary-on-dispose/tasks.md,T44,open,A_ignored,human,verification,no,none,End-to-end manual smoke (operator + dev)
+V077,t0643383,cuadrillasoledadaya/iCuadrilla-go::openspec/changes/archive/2026-05-11-add-prettier/tasks.md,T12,open,B_workflow,agent,workflow,no,none,
+V078,t1586973,zhenheco/autoseo::openspec/changes/archive/2025-11-11-restructure-lifetime-pricing/tasks.md,T169,open,B_operation,agent,operation,yes,none,Production
+V079,t1270672,prajwal-svm/research-paper-copilot::openspec/changes/archive/2026-07-02-add-v3-hacker-workspace/tasks.md,T11,done,A_completed,agent,code,no,none,
+V080,t0608602,cianfhoghlaim/cianfhoghlaim::openspec/changes/archive/2026-06-22-sync-skills-from-docs/tasks.md,T85,open,B_workflow,agent,workflow,no,none,
+V081,t0955400,jim80net/flotilla::openspec/changes/archive/2026-06-18-cos-context-mirror/tasks.md,T11,done,A_completed,agent,tests,no,other,DONE: go test -race ./... green
+V082,t0579265,ccradle/findABed::openspec/changes/archive/2026-03-20-platform-foundation/tasks.md,T49,done,A_completed,agent,code,no,none,
+V083,t1371742,smart-village-solutions/sva-studio::openspec/changes/archive/2026-03-08-enhance-test-coverage-tooling/tasks.md,T66,open,B_operation,agent,operation,no,optional,Phase 3: Optional
+V084,t1306394,rhernandezbas/ipnext-backend::openspec/changes/archive/2026-05-29-user-management-crud/tasks.md,T1,done,A_completed,agent,tests,no,none,
+V085,t0704177,dougis-org/cookbook-tanstack::openspec/changes/archive/2026-04-03-cookbook-recipe-search-infinite-scroll/tasks.md,T31,done,B_workflow,agent,workflow,no,none,
+V086,t0181051,IBM/simrun::openspec/changes/archive/2026-05-04-remove-unused-command-executors/tasks.md,T19,done,A_completed,agent,code,no,optional,"If no users remain, run `go mod tidy`"
+V087,t1084055,luci-efe/ReparaYa::openspec/changes/archive/2025-11-18-2025-11-17-profiles-contractor/tasks.md,T51,done,A_completed,agent,code,no,none,
+V088,t0911317,iivum/seafood-miniapp::openspec/changes/archive/2026-06-20-backend-driven-home-banner/tasks.md,T3,done,A_completed,agent,code,no,none,
+V089,t0791805,fireman333/study-rpg::openspec/changes/archive/2026-05-28-add-neurons-dmn-fate-card/tasks.md,T40,done,B_reason,agent,code,no,deferred,N/A: no interface change needed
+V090,t0078728,BqLee-AI/QuantAgent::openspec/changes/archive/2026-05-27-spike-alpaca-paper-adapter/tasks.md,T20,done,A_completed,agent,workflow,no,none,
+V091,t0609877,cianfhoghlaim/cianfhoghlaim::openspec/changes/archive/2026-06-26-oideachais-audit-phase-3e-split-crown-dependencies/tasks.md,T4,open,A_ignored,agent,code,no,none,
+V092,t0089746,CeeLav/Astrum::openspec/changes/archive/2025-12-05-optimize-capability-performance/tasks.md,T45,open,B_person,human,verification,no,none,待用户测试
+V093,t1319142,roshbhatia/sysinit::openspec/changes/archive/2026-07-08-build-agent-state-bus-and-surfaces/tasks.md,T31,done,B_workflow,agent,workflow,no,other,on explicit user direction only. Done
+V094,t1099667,manykarim/robotframework-allurevisitor::openspec/changes/archive/2026-06-04-publish-to-github-and-pypi/tasks.md,T16,open,A_ignored,agent,verification,no,none,
+V095,t1348701,sguan119/student-aid-v0.3::openspec/changes/archive/2026-01-14-add-shared-context-library/tasks.md,T6,open,B_reason,agent,verification,no,optional,optional pre-implementation gate
+V096,t1451693,tiagofur/solennix::openspec/changes/archive/2026-06-27-ios-catalog-english/tasks.md,T5,done,A_completed,agent,verification,no,none,
+V097,t1351691,sherif-fanous/pi-rtk::openspec/changes/archive/2026-05-13-cache-user-bash-rewrite/tasks.md,T5,open,B_person,human,verification,no,none,Manual smoke: run `!ls -al`
+V098,t0565286,carlos-aisa/FamilyFinances::openspec/changes/archive/2026-02-22-reporting-0-9-6-closeout-polish-hardening/tasks.md,T12,done,A_completed,agent,workflow,no,none,
+V099,t0277807,Momoyouta/study_platform_admin_frontend::openspec/changes/archive/2026-04-01-course-detail-cover-separate-submit-admin/tasks.md,T22,open,A_ignored,agent,verification,no,none,
+V100,t1286361,rainInfinity/code-agent::openspec/changes/archive/2026-05-04-multi-provider-api-config/tasks.md,T53,open,B_person,human,verification,no,none,Manually verify
+V101,t0478029,allev1985/starfinder::openspec/changes/archive/2026-06-02-character-sheet-layout/tasks.md,T34,open,A_ignored,human,verification,no,none,Manually verify
+V102,t1445800,thecharge/garden-planner::openspec/changes/archive/2026-04-22-bootstrap-spatial-garden-planner/tasks.md,T23,done,A_completed,agent,code,no,none,
+V103,t0226539,KiritoKing/PixiMoe.rs::openspec/changes/archive/2025-11-27-modernize-ui-with-shadcn/tasks.md,T59,done,B_reason,agent,code,no,optional,or use shadcn Checkbox component
+V104,t1529028,whortleberrybearer/WetherspooningV4-Openspec::openspec/changes/archive/2025-12-29-2025-12-29-migrate-visits-to-firebase/tasks.md,T66,open,B_person,human,verification,no,none,Manual integration testing
+V105,t0264219,Max-Loo/multi-chat::openspec/changes/archive/2026-02-25-replace-openai-with-ai-sdk/tasks.md,T17,open,A_ignored,agent,verification,no,none,
+V106,t0581590,ccradle/findABed::openspec/changes/archive/2026-04-09-persistent-notifications/tasks.md,T13,done,A_completed,agent,verification,no,none,
+V107,t1078430,llz383455526/vscode-image-preview-plus::openspec/changes/archive/2026-03-17-image-preview-plus/tasks.md,T56,open,A_ignored,agent,verification,no,none,
+V108,t1033909,langoai/lango::openspec/changes/archive/2026-05-12-settlementprogression-request-guard-coverage/tasks.md,T6,open,A_ignored,agent,workflow,no,none,
+V109,t1273554,psic4t/nospeak::openspec/changes/archive/2025-12-04-add-theme-aware-logo-branding/tasks.md,T17,open,B_person,human,verification,no,none,Manually verify in the browser
+V110,t0843031,getvictor/fleet-edr::openspec/changes/archive/2026-07-07-clickhouse-event-store/tasks.md,T19,done,A_completed,agent,code,no,none,
+V111,t0475326,alexmaryin/FollowMyMus::openspec/changes/archive/2026-06-27-paginate-musicbrainz-releases-media/tasks.md,T26,open,A_ignored,human,verification,no,none,Manual smoke test
+V112,t0945257,jefferyHHHHHHH/etgy_web::openspec/changes/archive/2025-11-11-enhance-ui-design-system/tasks.md,T23,done,A_completed,agent,code,no,none,
+V113,t0842328,getvictor/fleet-edr::openspec/changes/archive/2026-06-02-btm-launchd-persistence-rework/tasks.md,T14,open,A_ignored,agent,verification,no,none,
+V114,t0772408,fabiogaliano/hearted.music::openspec/changes/archive/2026-03-06-auth-migration-better-auth/tasks.md,T66,open,B_person,human,verification,no,none,Manual test
+V115,t1575008,yunluoxincheng/safevault::openspec/changes/archive/2026-02-07-security-hardening-phase3/tasks.md,T50,open,B_operation,agent,operation,no,none,
+V116,t1565832,yoniLavi/puzzles-ts::openspec/changes/archive/2026-07-03-adopt-narratable-deduction-engine/tasks.md,T6,done,A_completed,agent,docs,no,none,
+V117,t1007140,kirineko/deepy::openspec/changes/archive/2026-05-19-add-experimental-textual-tui/tasks.md,T36,open,A_ignored,agent,code,no,none,
+V118,t1410242,susomejias/rembric::openspec/changes/archive/2026-06-07-rich-session-summaries-for-handoff/tasks.md,T4,done,B_reason,agent,code,no,optional,optionally with the agreed pathological guard
+V119,t0363589,SyntheticBrains/nematode::openspec/changes/archive/2025-11-02-refactor-agent-architecture/tasks.md,T16,done,A_completed,agent,verification,no,none,
+V120,t0991694,kazemim99/Booking::openspec/changes/archive/2025-11-04-replace-registration-with-figma-design/tasks.md,T79,open,A_ignored,agent,code,no,none,
+V121,t0374074,Teksi75/pre_utn::openspec/changes/archive/2026-06-17-challenge-exercises-expansion/tasks.md,T26,done,A_completed,agent,code,no,none,
+V122,t1456049,timlawrenz/fluffy-train::openspec/changes/archive/2025-11-18-add-content-strategy-engine/tasks.md,T123,open,A_ignored,agent,code,no,none,
+V123,t0320421,Robert-Kung/mango-linebot::openspec/changes/archive/2026-06-25-mango-groupbuy-mvp/tasks.md,T9,done,A_completed,agent,code,no,none,
+V124,t1430346,tatargabor/set-core::openspec/changes/archive/2026-04-27-orchestration-pause-resume/tasks.md,T37,done,A_completed,agent,verification,no,none,
+V125,t0608606,cianfhoghlaim/cianfhoghlaim::openspec/changes/archive/2026-06-22-sync-skills-from-docs/tasks.md,T89,open,B_workflow,agent,workflow,no,none,
+V126,t0041485,AvlKP/ranting-jatuh-server::openspec/changes/archive/2026-06-18-fix-event-timestamp-tz/tasks.md,T22,open,B_workflow,agent,workflow,no,deferred,only after implementation is complete
+V127,t0244007,LonelyYeezhiChicken/youtube_music_app::openspec/changes/archive/2026-01-09-update-app-icon/tasks.md,T24,open,B_person,human,verification,no,none,visually confirm; Manual verification required
+V128,t1243289,pablo-albaladejo/kaiord::openspec/changes/archive/2026-05-02-bridge-popup-redesign/tasks.md,T19,done,A_completed,agent,tests,no,none,
+V129,t0912684,infonl/dimpact-zaakafhandelcomponent::openspec/changes/archive/2026-06-18-replace-ci-cache-with-artifacts/tasks.md,T10,done,A_completed,agent,code,no,none,
+V130,t0089428,CeeLav/Astrum::openspec/changes/archive/2025-12-03-add-asprofiler-system/tasks.md,T145,open,B_workflow,agent,workflow,no,none,
+V131,t1122989,meguruit/SpecDrawing::openspec/changes/archive/2026-04-27-enhance-dev-trace/tasks.md,T64,open,B_reason,agent,verification,no,deferred,standalone production smoke deferred
+V132,t0173480,HiroyukiFuruno/KatanA::openspec/changes/archive/2026-04-12-v0-21-0-shortcut-customization/tasks.md,T34,open,A_ignored,agent,workflow,no,none,
+V133,t0290559,Natacha-ds/ColorRush::openspec/changes/archive/2026-05-09-feat-i18n-fr-en/tasks.md,T2,done,B_operation,human,operation,no,none,Manual setup (Tony); Provide TTS API access
+V134,t1448247,thienchi2109/lims-lite::openspec/changes/archive/2025-12-18-add-pg-textsearch-bm25/tasks.md,T56,open,B_operation,agent,operation,no,none,
+V135,t1434789,tedivm/oscilla::openspec/changes/archive/2026-03-28-game-engine-foundation/tasks.md,T13,done,A_completed,agent,code,no,none,
+V136,t1375304,smy-101/cc-connect::openspec/changes/archive/2026-03-17-mvp-integration/tasks.md,T37,done,A_completed,agent,tests,no,none,
+V137,t1585892,zhangzimingmmz/zhaobiao::openspec/changes/archive/miniapp-auth-family-style-unification-2026-03-31/tasks.md,T8,open,A_ignored,agent,verification,no,none,
+V138,t1568006,yortyrh/resubuild::openspec/changes/archive/2026-06-18-add-icon-generation-script/tasks.md,T16,open,B_person,human,verification,no,blocked,requires dev server + browser; the user can run
+V139,t1409186,susomejias/rembric::openspec/changes/archive/2026-05-16-fix-session-summary-all-clients/tasks.md,T54,open,B_reason,agent,docs,no,deferred,DEFERRED — non-blocking docs
+V140,t0691215,diegomez/feedback-v2::openspec/changes/archive/calibracion-ui-upgrade/tasks.md,T20,open,A_ignored,agent,code,no,none,
+V141,t0994153,keathmilligan/neovide-tabs::openspec/changes/archive/2025-11-29-improve-process-shutdown/tasks.md,T8,done,A_completed,agent,code,no,none,
+V142,t1397249,stefanhoelzl/workflow-engine::openspec/changes/archive/2026-05-02-migrate-to-vps/tasks.md,T19,done,B_operation,human,operation,no,none,Pre-merge end-to-end smoke (operator
+V143,t0288780,Nasghul101/QuizBattles::openspec/changes/archive/2026-02-05-add-game-invite-system/tasks.md,T2,open,A_ignored,agent,code,no,none,
+V144,t1055979,leonardoacosta/nexus::openspec/changes/archive/2026-05-20-credentials-rich-emission/tasks.md,T11,open,A_ignored,agent,verification,no,none,
+V145,t0577853,caseyWebb/yet-another-meal-planner::openspec/changes/archive/2026-07-06-satellite-source-audit/tasks.md,T21,done,A_completed,agent,code,no,other,client/satellite-audit.tsx re-renders the shared AuditHero
+V146,t0827527,gadgetmies/fomoplayer::openspec/changes/archive/2026-05-07-fix-pr-preview-handoff-login/tasks.md,T7,done,A_completed,agent,code,no,none,
+V147,t0344581,Shaun520/Astra-Studio::openspec/changes/archive/2026-05-27-knowledge-base-image-upload/tasks.md,T7,done,A_completed,agent,code,no,none,
+V148,t0201907,Jackela/ai_enhanced_pdf_scholar::openspec/changes/archive/2025-11-20-refactor-api-routes-complexity/tasks.md,T64,done,A_completed,agent,code,no,other,moved to helper ✅
+V149,t1445602,theCat69/open-docker-nest::openspec/changes/archive/2026-04-19-add-dockerized-opencode-workflow/tasks.md,T13,done,A_completed,agent,docs,no,none,
+V150,t1498081,twotwoba/oxnorm-cli::openspec/changes/archive/2026-03-18-project-config-upgrader/tasks.md,T74,open,A_ignored,agent,tests,no,none,
