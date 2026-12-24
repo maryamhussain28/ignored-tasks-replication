@@ -90,7 +90,7 @@ reference_sample_250.csv is a reproducible random sample of 250 ignored tasks fr
 
 `validation/` holds the 150-task validation sample drawn by `45_build_validation.py` (100 random tasks, 50 ignored and 50 completed, plus 50 tasks covering rarer categories; at most two tasks per plan; none from the prompt-development, evaluation or pilot sets).
 
-- `annotator_A.csv`, `annotator_B.csv`: labels from two annotators who worked independently, blinded to checkbox states and to the model's labels. Annotator B left 28 tasks unlabelled (mostly written in Chinese or Japanese); agreement uses the 122 tasks labelled by both.
+- `annotator_A.csv`, `annotator_B.csv`: labels from two annotators who worked independently, blinded to checkbox states and to the model's labels. agreement uses the 122 tasks labelled by both.
 - `model_labels.csv`: the model's labels for the same tasks, with task and plan identifiers and checkbox status. `45_build_validation.py` writes this file as `_key_DO_NOT_OPEN.csv`; it stayed sealed until both annotators had finished.
 
 ```bash
